@@ -42,12 +42,12 @@ export const siteConfig = {
 	],
 	links: {
 		github: 'https://github.com/SaberMahmoud1',
-		linkedin: 'https://linkedin.com/in/saber-mahmoud-2450b0246',
+		linkedin: 'https://linkedin.com/in/sabermahmoud1',
 		twitter: 'https://twitter.com/llEng_Saberll',
 		facebook: 'https://facebook.com/saberm2024',
 		instagram: 'https://instagram.com/il__sa_sa__li',
 		whatsapp: 'https://wa.me/201119899016',
-		email: 'saber.mahmoud702@eng-st.cu.edu.eg',
+		email: 'mailto:saber.mahmoud702@eng-st.cu.edu.eg',
 		phone: 'tel:+201119899016',
 	},
 };
