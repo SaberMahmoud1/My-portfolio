@@ -47,7 +47,7 @@ export function AboutPreview() {
 					>
 						<h3 className="text-2xl font-bold mb-4">Digital & Embedded Systems Engineer</h3>
 						<p className="text-muted-foreground mb-6">
-  						I'm a passionate engineering student specializing in digital systems and embedded technologies. I thrive on solving real-world problems through RTL design, hardware verification, and system-level integration. My academic journey and hands-on project experience have equipped me with the tools to build efficient, reliable, and performance-focused solutions.
+  						I'm a passionate engineering graduate specializing in digital systems and embedded technologies. I thrive on solving real-world problems through RTL design, hardware verification, and system-level integration. My academic journey and hands-on project experience have equipped me with the tools to build efficient, reliable, and performance-focused solutions.
 						</p>
 
 
