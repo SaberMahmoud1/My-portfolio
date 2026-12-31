@@ -21,7 +21,7 @@ export default function AboutPage() {
 					<motion.div variants={fadeIn('right', 0.3)} className="space-y-6">
 						<h1 className="text-4xl font-bold">About Me</h1>
 						<p className="text-lg text-muted-foreground">
-							I am a dedicated engineering student specializing in digital design and embedded systems. Driven by a passion for innovation and real-world problem-solving, I’ve developed strong technical skills through hands-on projects, academic research, and industry-level training. My work spans FPGA development, system verification, and hardware-software integration, all fueled by a commitment to continuous learning and impactful engineering solutions.
+							I am a dedicated engineering graduate specializing in digital design and embedded systems. Driven by a passion for innovation and real-world problem-solving, I’ve developed strong technical skills through hands-on projects, academic research, and industry-level training. My work spans FPGA development, system verification, and hardware-software integration, all fueled by a commitment to continuous learning and impactful engineering solutions.
 						</p>
 						<div className="space-y-4">
 							<h2 className="text-2xl font-semibold">My Journey</h2>
