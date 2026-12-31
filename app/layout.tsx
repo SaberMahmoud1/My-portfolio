@@ -10,7 +10,7 @@ const inter = Inter({ subsets: ['latin'] });
 
 export const metadata: Metadata = {
 	title: 'Saber Mahmoud',
-	description: 'Degital design and Verification engineer.',
+	description: 'Digital design and Verification engineer.',
 };
 
 export default function RootLayout({
